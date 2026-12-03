@@ -1,5 +1,5 @@
 {
-  "version": "20261202",
+  "version": "20261203.2",
   "articles": [
     {
       "id": "nccn2026",
@@ -104,6 +104,17 @@
       "enTitle": "Contrast-enhanced ultrasound to optimize Mohs margins in primary DFSP (2026)",
       "source": "Frontiers in Oncology，2026（中山三院）",
       "summary": "220 例莫氏手术，高频超声+CEUS 降低外周切缘阳性率。"
+    },
+    {
+      "id": "mohs2008",
+      "lang": "zh",
+      "title": "Mohs显微描记手术——治疗皮肤恶性肿瘤的金标准（综述）",
+      "enTitle": "Mohs Micrographic Surgery: Gold Standard for Common Skin Malignancies (Review)",
+      "source": "李航，《中国美容医学》2008；好大夫在线转载",
+      "enSource": "Li Hang, Chinese Journal of Aesthetic Medicine, 2008; via Haodf.com",
+      "summary": "系统介绍 Mohs 手术的历史、原理（切缘全面检测+缺损最小）、治愈率数据、适应证（明确含 DFSP）、操作步骤与术前术后注意事项。点击打开原文件。",
+      "enSummary": "History, principle (complete margin examination with a minimal defect), cure-rate data, indications (incl. DFSP), operative steps and perioperative notes. Tap to open the file.",
+      "pdf": "mohs-micrographic-surgery-haodf.pdf"
     },
     {
       "id": "imatinib2024",
