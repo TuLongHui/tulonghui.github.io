@@ -1,0 +1,125 @@
+{
+  "version": "20261202",
+  "articles": [
+    {
+      "id": "nccn2026",
+      "lang": "en",
+      "title": "NCCN 临床实践指南——隆突性皮肤纤维肉瘤（第 2.2026 版）",
+      "enTitle": "NCCN Clinical Practice Guidelines — DFSP (Version 2.2026)",
+      "source": "美国 NCCN，2025 年 10 月发布",
+      "summary": "现行国际权威诊疗指南，涵盖诊断、手术方式（Mohs/PDEMA）、切缘处理、随访与靶向治疗。"
+    },
+    {
+      "id": "nccn2025",
+      "lang": "en",
+      "title": "NCCN 临床实践指南——隆突性皮肤纤维肉瘤（第 1.2025 版）",
+      "enTitle": "NCCN Clinical Practice Guidelines — DFSP (Version 1.2025)",
+      "source": "美国 NCCN，2024 年 10 月发布",
+      "summary": "上一版国际指南，强调深部活检、莫氏手术与切缘阴性的重要性。"
+    },
+    {
+      "id": "nhc2025",
+      "lang": "zh",
+      "title": "国家卫健委《罕见病诊疗指南》——隆突性皮肤纤维肉瘤（2025 年版）",
+      "enTitle": "National Health Commission Rare-Disease Guideline — DFSP (2025)",
+      "source": "国家卫生健康委，2025",
+      "summary": "国内权威指南，含流行病学、诊断、手术、伊马替尼与随访建议。"
+    },
+    {
+      "id": "sh9h2020",
+      "lang": "zh",
+      "title": "上海九院多学科诊治实施规范——DFSP 专家共识（2020）",
+      "enTitle": "Shanghai Ninth People's Hospital MDT Consensus on DFSP (2020)",
+      "source": "上海交通大学学报（医学版），2021（共识 2020）",
+      "summary": "多学科协作模式，改良\"慢 Mohs\"手术与伊马替尼的临床应用。"
+    },
+    {
+      "id": "55cases2023",
+      "lang": "zh",
+      "title": "隆突性皮肤纤维肉瘤 55 例临床病理分析",
+      "enTitle": "Clinicopathologic analysis of 55 DFSP cases (2023)",
+      "source": "南通大学学报（医学版），2023",
+      "summary": "单中心 55 例回顾，含发病部位、病理分型、免疫组化与复发情况。"
+    },
+    {
+      "id": "breast2026",
+      "lang": "zh",
+      "title": "乳腺隆突性皮肤纤维肉瘤影像学误诊分析及文献复习（1 例）",
+      "enTitle": "Imaging misdiagnosis of breast DFSP: a case report and review (2026)",
+      "source": "影像研究与医学应用，2026",
+      "summary": "乳腺 DFSP 被误诊为叶状肿瘤的个案，剖析误诊原因与鉴别要点。"
+    },
+    {
+      "id": "ctmri2020",
+      "lang": "zh",
+      "title": "隆突性皮肤纤维肉瘤的 CT 和 MRI 影像学分析——附 10 例报道",
+      "enTitle": "CT and MRI imaging analysis of DFSP: 10-case report (2020)",
+      "source": "罕少疾病杂志，2020",
+      "summary": "10 例影像特征总结，有助于术前诊断与手术方式选择。"
+    },
+    {
+      "id": "meta4cases2023",
+      "lang": "zh",
+      "title": "隆突性皮肤纤维肉瘤远处转移 4 例临床病理分析",
+      "enTitle": "DFSP with distant metastasis: clinicopathologic analysis of 4 cases (2023)",
+      "source": "临床与实验病理学杂志，2023（中山三院）",
+      "summary": "转移罕见，4 例均转移至肺并分析纤维肉瘤型的高危因素。"
+    },
+    {
+      "id": "multi2020",
+      "lang": "en",
+      "title": "同一肿瘤内出现多种组织学亚型的隆突性皮肤纤维肉瘤",
+      "enTitle": "Multiple histologic subtypes of DFSP in the same tumor (2015)",
+      "source": "Rom. J. Intern. Med，2015",
+      "summary": "单一肿瘤含典型、纤维肉瘤、肌样、黏液样多区域，谈亚型与鉴别。"
+    },
+    {
+      "id": "treatment2025",
+      "lang": "en",
+      "title": "隆突性皮肤纤维肉瘤：诊断与分子病理（治疗综述）",
+      "enTitle": "DFSP: Diagnostics and molecular pathology (review, 2025)",
+      "source": "Current Treatment Options in Oncology，2025",
+      "summary": "系统综述：发病率、病理、分子驱动、手术与伊替尼、免疫治疗。"
+    },
+    {
+      "id": "lungmeta2022",
+      "lang": "zh",
+      "title": "纤维肉瘤型隆突性皮肤纤维肉瘤伴肺转移 1 例报告",
+      "enTitle": "Fibrosarcomatous DFSP with lung metastasis: case report (2022)",
+      "source": "实用癌症杂志，2022（中山大学孙逸仙纪念医院）",
+      "summary": "FS-DFSP 复发并肺转移个案，展示 NGS 与伊马替尼治疗经过。"
+    },
+    {
+      "id": "ki67_153cases2026",
+      "lang": "en",
+      "title": "Ki-67、COL1A1::PDGFB 与莫氏手术+伊马替尼（153 例中国患者）",
+      "enTitle": "Integrated molecular pathology and outcomes in 153 Chinese DFSP patients (2026)",
+      "source": "BMC Cancer，2026（中山三院）",
+      "summary": "大样本单中心队列：分子标志、Ki-67 与莫氏手术+伊马替尼疗效。"
+    },
+    {
+      "id": "ceus2026",
+      "lang": "en",
+      "title": "超声造影优化莫氏手术切缘——原发 DFSP 回顾性队列研究",
+      "enTitle": "Contrast-enhanced ultrasound to optimize Mohs margins in primary DFSP (2026)",
+      "source": "Frontiers in Oncology，2026（中山三院）",
+      "summary": "220 例莫氏手术，高频超声+CEUS 降低外周切缘阳性率。"
+    },
+    {
+      "id": "imatinib2024",
+      "lang": "zh",
+      "title": "甲磺酸伊马替尼（格尼可）药品说明书要点",
+      "enTitle": "Imatinib Mesylate (Genike) label highlights",
+      "source": "正大天晴，说明书（2023 修订）",
+      "summary": "伊马替尼适应症、DFSP 剂量、用法与不良反应、监测要点。"
+    },
+    {
+      "id": "icdo3",
+      "lang": "en",
+      "title": "ICD-O-3 肿瘤学国际疾病分类（WHO 第3版）——原文件查阅",
+      "enTitle": "ICD-O-3 International Classification of Diseases for Oncology, 3rd ed. (WHO)",
+      "source": "世界卫生组织（WHO），第3版",
+      "summary": "肿瘤学国际疾病分类权威编码手册（解剖部位/形态学编码），病理报告编码与保险理赔条款对照的官方依据。点击直接打开原文件（约5MB）。"
+    }
+  ]
+}
