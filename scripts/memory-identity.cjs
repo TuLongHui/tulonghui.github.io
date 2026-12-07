@@ -135,8 +135,9 @@ async function rmw(path, mutate, commitMsg) {
     const { execFile } = require('child_process')
     const path = require('path')
     await new Promise((resolve) => {
+      // v2.2.36 修复：env 必须继承父进程 process.env（此前整段覆盖丢 PATH，Actions 里 spawn node ENOENT）
       execFile('node', [path.join(__dirname, 'remind-identity.cjs'), CODE, USER_ID], {
-        env: { WX_APPID: APPID, WX_APP_SECRET: SECRET, GH_TOKEN: GH_TOKEN }
+        env: Object.assign({}, process.env, { WX_APPID: APPID, WX_APP_SECRET: SECRET, GH_TOKEN: GH_TOKEN })
       }, (err, stdout, stderr) => {
         if (err) { console.error('remind-identity sub-run failed:', stderr || err.message) ; process.exitCode = 1 }
         else { console.log(stdout.trim()) }
