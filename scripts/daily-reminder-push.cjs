@@ -193,23 +193,46 @@ function truncate(s, n) {
     if (seenOpenIds[user.openId]) { skipped++; continue }
     seenOpenIds[user.openId] = true
 
-    // ===== test 模式：只发第一条测试消息 =====
+    // ===== test 模式：取该用户真实计划里最近一个未完成节点，演示真实推送内容（项目名+剩余天数） =====
     if (MODE === 'test') {
       const isEn = user.lang === 'en'
+      const fromItems = (items) => (items || [])
+        .filter(it => it && it.r && !it.c)
+        .map(it => ({ date: it.r, exam: it.e || '' }))
+      const tgts = fromItems(user.followPlanItems).concat(fromItems(user.medPlanItems))
+      if (!tgts.length) tgts = buildDates(user).filter(t => !t.checked).map(t => ({ date: t.date, exam: '' }))
+      // 按东八区今天取最近的未来节点；没有未来节点则取最后一条未完成
+      const future = tgts.filter(t => t.date >= today).sort((a, b) => (a.date < b.date ? -1 : 1))
+      const node = future[0] || (tgts.length ? tgts[tgts.length - 1] : null)
+      let examName = isEn ? 'Test push' : '测试推送'
+      let remain = isEn ? 'Push channel works' : '推送链路已打通'
+      let note = isEn ? 'Test, please ignore' : '测试推送，请忽略'
+      let dateVal = today
+      if (node) {
+        const dMs = new Date(node.date + 'T00:00:00+08:00').getTime()
+        const tMs = new Date(today + 'T00:00:00+08:00').getTime()
+        const remainDays = Math.round((dMs - tMs) / 86400000)
+        dateVal = node.date
+        examName = node.exam || (isEn ? 'Follow-up examination' : '复查检查')
+        remain = remainDays <= 0 ? (isEn ? 'Due today' : '已到期')
+          : remainDays === 1 ? (isEn ? 'Due tomorrow' : '明天到期')
+          : (isEn ? 'Due in ' + remainDays + ' days' : '剩余 ' + remainDays + ' 天')
+        note = isEn ? 'Real plan demo, not a due alert' : '真实计划演示（非到期提醒），请忽略'
+      }
       const body = {
         touser: user.openId,
         template_id: TEMPLATE_ID,
         page: 'pages/index/index?category=secret&tab=tab-discharge',
         data: {
-          date1: { value: today },
-          thing2: { value: truncate(isEn ? 'Test push' : '测试推送', 20) },
-          thing3: { value: truncate(isEn ? 'Test, please ignore' : '测试推送，请忽略', 20) },
-          thing4: { value: truncate(isEn ? 'Push channel works' : '推送链路已打通', 20) }
+          date1: { value: dateVal },
+          thing2: { value: truncate(remain, 20) },
+          thing3: { value: truncate(examName, 20) },
+          thing4: { value: truncate(note, 20) }
         }
       }
       const resp = await httpJson('POST', 'https://api.weixin.qq.com/cgi-bin/message/subscribe/send?access_token=' + TOKEN, body)
       const ok = resp.data && resp.data.errcode === 0
-      console.log((ok ? 'TEST SENT' : 'TEST FAIL') + ' user=' + userId + (ok ? '' : ' err=' + JSON.stringify(resp.data)))
+      console.log((ok ? 'TEST SENT' : 'TEST FAIL') + ' user=' + userId + ' date=' + dateVal + ' exam=' + examName + ' remain=' + remain + (ok ? '' : ' err=' + JSON.stringify(resp.data)))
       process.exit(ok ? 0 : 2)
     }
 
