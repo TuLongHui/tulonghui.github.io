@@ -182,7 +182,7 @@ function truncate(s, n) {
   const cnTmr = new Date(cnNow.getTime() + 86400000)
   const today = cnNow.getUTCFullYear() + '-' + pad(cnNow.getUTCMonth() + 1) + '-' + pad(cnNow.getUTCDate())
   const tmr = cnTmr.getUTCFullYear() + '-' + pad(cnTmr.getUTCMonth() + 1) + '-' + pad(cnTmr.getUTCDate())
-  // v2.5.8 推送窗口提前一周：剩余 7 天 / 明天 / 当天 各推一条
+  // v2.5.8 推送窗口提前一周：用户定稿为两档——剩余 7 天 / 当天 各推一条（明天到期不推）
   const cnWeek = new Date(cnNow.getTime() + 7 * 86400000)
   const week = cnWeek.getUTCFullYear() + '-' + pad(cnWeek.getUTCMonth() + 1) + '-' + pad(cnWeek.getUTCDate())
   let sent = 0, skipped = 0
@@ -248,8 +248,8 @@ function truncate(s, n) {
     if (!targets.length) {
       targets = buildDates(user).filter(t => !t.checked).map(t => ({ date: t.date, exam: '' }))
     }
-    // v2.5.8 推送窗口：提前 7 天开始（剩余 7 天→明天到期→今天到期 三档）
-    const due = targets.filter(t => t.date === today || t.date === tmr || t.date === week)
+    // v2.5.8 推送窗口（用户定稿两档）：剩 7 天推「剩余 7 天」+ 当天推「今天到期」，共 2 条/节点
+    const due = targets.filter(t => t.date === today || t.date === week)
     if (!due.length) continue
 
     const isEn = user.lang === 'en'
