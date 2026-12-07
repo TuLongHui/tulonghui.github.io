@@ -182,6 +182,9 @@ function truncate(s, n) {
   const cnTmr = new Date(cnNow.getTime() + 86400000)
   const today = cnNow.getUTCFullYear() + '-' + pad(cnNow.getUTCMonth() + 1) + '-' + pad(cnNow.getUTCDate())
   const tmr = cnTmr.getUTCFullYear() + '-' + pad(cnTmr.getUTCMonth() + 1) + '-' + pad(cnTmr.getUTCDate())
+  // v2.5.8 推送窗口提前一周：剩余 7 天 / 明天 / 当天 各推一条
+  const cnWeek = new Date(cnNow.getTime() + 7 * 86400000)
+  const week = cnWeek.getUTCFullYear() + '-' + pad(cnWeek.getUTCMonth() + 1) + '-' + pad(cnWeek.getUTCDate())
   let sent = 0, skipped = 0
   const consumed = []  // [{userId, count}] 用于推送成功后扣减 quota
   const seenOpenIds = {}  // v2.1.36 openid 去重：同一微信用户可能残留多个 userId 条目，只推一次
@@ -245,16 +248,20 @@ function truncate(s, n) {
     if (!targets.length) {
       targets = buildDates(user).filter(t => !t.checked).map(t => ({ date: t.date, exam: '' }))
     }
-    const due = targets.filter(t => t.date === today || t.date === tmr)
+    // v2.5.8 推送窗口：提前 7 天开始（剩余 7 天→明天到期→今天到期 三档）
+    const due = targets.filter(t => t.date === today || t.date === tmr || t.date === week)
     if (!due.length) continue
 
     const isEn = user.lang === 'en'
     for (const d of due) {
       const examName = d.exam || (isEn ? 'Follow-up examination' : '复查检查')
-      // 天数描述：与客户端横幅口径一致（明天/今天/已超期N天）
-      const remain = d.date === tmr ? (isEn ? 'Due tomorrow' : '明天到期')
-        : d.date === today ? (isEn ? 'Due today' : '今天到期')
-        : d.date
+      // 天数描述：通用剩余天数（今天到期/明天到期/剩余N天），与客户端横幅口径一致
+      const dMs = new Date(d.date + 'T00:00:00+08:00').getTime()
+      const tMs = new Date(today + 'T00:00:00+08:00').getTime()
+      const n = Math.round((dMs - tMs) / 86400000)
+      const remain = n <= 0 ? (isEn ? 'Due today' : '今天到期')
+        : n === 1 ? (isEn ? 'Due tomorrow' : '明天到期')
+        : (isEn ? 'Due in ' + n + ' days' : '剩余 ' + n + ' 天')
       const note = isEn ? 'Please arrange the exam' : '请安排检查，详见小程序复查页'
       const body = {
         touser: user.openId,
