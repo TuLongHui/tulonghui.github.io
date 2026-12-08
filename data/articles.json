@@ -1,6 +1,17 @@
 {
-  "version": "20261203.2",
+  "version": "20261208.1",
   "articles": [
+    {
+      "id": "nccn2027",
+      "lang": "en",
+      "title": "NCCN 临床实践指南——隆突性皮肤纤维肉瘤（第 1.2027 版，中英对照）",
+      "enTitle": "NCCN Clinical Practice Guidelines — DFSP (Version 1.2027, bilingual)",
+      "source": "美国 NCCN，2026-08-21 发布 · 医脉通授权中英对照版",
+      "enSource": "NCCN (US), Version 1.2027 released Aug 21, 2026; bilingual edition via Medlive",
+      "summary": "现行最新版国际权威诊疗指南，涵盖诊断、手术方式、切缘处理、随访与靶向治疗；中英对照排版便于逐条对照原文，共 46 页。点击直接打开原文件。",
+      "enSummary": "The newest international guideline (Version 1.2027, updated Aug 21, 2026) covering diagnosis, surgery, margin management, follow-up and targeted therapy; bilingual Chinese-English layout, 46 pages. Tap to open the file.",
+      "pdf": "nccn-dfsp-2027v1-zh-en.pdf"
+    },
     {
       "id": "nccn2026",
       "lang": "en",
