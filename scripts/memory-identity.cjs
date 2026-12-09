@@ -124,6 +124,8 @@ async function rmw(path, mutate, commitMsg) {
 }
 
 ;(async () => {
+  // v2.2.37: 事件/指纹追踪（同秒双跑时便于对照哪次成功哪次良性退出）
+  console.log('event=' + EVENT + ' codeFp=' + fpOf(CODE).slice(0, 10) + (USER_ID ? ' userId=' + USER_ID : '') + (REQUEST_ID ? ' rid=' + REQUEST_ID : ''))
   if ((EVENT !== 'memory-bind' && EVENT !== 'memory-lookup' && EVENT !== 'remind-identity') || !CODE || !APPID || !SECRET || !GH_TOKEN) {
     console.error('usage: node memory-identity.cjs <memory-bind|memory-lookup|remind-identity> <code> [userId] [requestId]  (env: WX_APPID/WX_APP_SECRET/GH_TOKEN)')
     process.exit(1)
@@ -155,13 +157,21 @@ async function rmw(path, mutate, commitMsg) {
   try { data = JSON.parse(r.body) } catch (e) {}
   if (!data.openid) {
     console.error('no openid, errcode=' + data.errcode + ' errmsg=' + data.errmsg)
-    // lookup 必须落结果（客户端在轮询等待），bind 直接失败退出即可
+    // v2.2.37: 40163(code been used)/40029(invalid code) 为良性——同 code 被并发运行消费或已过期，
+    // 并发的另一次运行通常已完成绑定，服务端无可动作；放行避免 Actions 误报失败骚扰订阅邮件。
+    // 真正的配置错误（如 40001 密钥错）仍退出 1。
+    const benignCodeErr = data.errcode === 40163 || data.errcode === 40029
+    // lookup 必须落结果（客户端在轮询等待），良性/失败都写
     if (EVENT === 'memory-lookup' && REQUEST_ID) {
       const ok = await rmw(RESULT_FILE, (obj) => {
         if (!obj.results || typeof obj.results !== 'object') obj.results = {}
         obj.results[REQUEST_ID] = { found: false, error: 'openid-fail', ts: Date.now() }
       }, 'memory-lookup openid-fail ' + new Date().toISOString().slice(0, 10))
       console.log('lookup failure result written: ' + ok)
+    }
+    if (benignCodeErr) {
+      console.log('benign code error (' + data.errcode + '), another run likely consumed this code — exit 0')
+      process.exit(0)
     }
     process.exit(1)
   }
