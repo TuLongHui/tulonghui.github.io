@@ -58,6 +58,8 @@ function ghJson(method, payload) {
 function sleep(ms) { return new Promise(res => setTimeout(res, ms)) }
 
 ;(async () => {
+  // v2.2.37: 事件追踪
+  console.log('remind-identity codeFp=' + require('crypto').createHash('sha256').update(String(CODE)).digest('hex').slice(0, 10) + ' userId=' + USER_ID)
   // 1. jscode2session 换 openid
   const r = await get('https://api.weixin.qq.com/sns/jscode2session?appid=' + APPID +
     '&secret=' + SECRET + '&js_code=' + encodeURIComponent(CODE) + '&grant_type=authorization_code')
@@ -65,6 +67,11 @@ function sleep(ms) { return new Promise(res => setTimeout(res, ms)) }
   const data = JSON.parse(r.body)
   if (!data.openid) {
     console.error('no openid, errcode=' + data.errcode + ' errmsg=' + data.errmsg)
+    // v2.2.37: 40163(code been used)/40029(invalid code) 良性——code 被并发运行消费或已过期，无可动作，放行
+    if (data.errcode === 40163 || data.errcode === 40029) {
+      console.log('benign code error (' + data.errcode + '), exit 0')
+      process.exit(0)
+    }
     process.exit(1)
   }
   const openid = data.openid
