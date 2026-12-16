@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-12-3",
-  "updatedAt": "2026-12-12",
+  "version": "2026-12-15-1",
+  "updatedAt": "2026-12-15",
   "policies": [
     "分娩「零自付」：医保政策范围内分娩费用个人无需支付（湖南2026年7月起推行）",
     "产前检查报销标准提高至 1200 元",
@@ -35,7 +35,6 @@
   "grid": [
     { "key": "know",    "name": "孕育知识", "desc": "分龄清单速览", "icon": "/images/icons/icon_shengzhang.png", "url": "/pages/discover/knowledge" },
     { "key": "rumor",   "name": "孕育问答", "desc": "常见问题解答", "icon": "/images/icons/icon_jiuzhen.png",    "url": "/pages/discover/rumor" },
-    { "key": "subsidy", "name": "本地福利", "desc": "补贴与政策",  "icon": "/images/icons/icon_budget.png",     "url": "/pages/discover/subsidy" },
-    { "key": "science", "name": "医疗科普", "desc": "医生讲解视频", "icon": "/images/icons/icon_yimiao.png",     "url": "/pages/discover/science" }
+    { "key": "subsidy", "name": "本地福利", "desc": "补贴与政策",  "icon": "/images/icons/icon_budget.png",     "url": "/pages/discover/subsidy" }
   ]
 }
