@@ -1,12 +1,12 @@
 {
-  "version": "2026-12-24-1",
-  "updatedAt": "2026-12-24",
+  "version": "2026-12-29-1",
+  "updatedAt": "2026-12-29",
   "scienceVisible": true,
   "shopping": [
-    { "name": "待产包清单好物", "price": "参考商城价", "link": "" },
-    { "name": "新生儿奶粉 · 1 段", "price": "参考商城价", "link": "" },
-    { "name": "纸尿裤 · NB/S/M", "price": "参考商城价", "link": "" },
-    { "name": "婴儿湿巾 · 大包", "price": "参考商城价", "link": "" }
+    { "name": "十月结晶 待产包 40 件套（京东自营 · 热销第一）", "price": "约 ¥206", "link": "https://search.jd.com/Search?keyword=%E5%8D%81%E6%9C%88%E7%BB%BC%E6%B0%8F%E5%BE%85%E4%BA%A7%E5%8C%8540%E4%BB%B6%E5%A5%97" },
+    { "name": "Babycare 山茶轻柔纸尿裤 NB/S 码", "price": "约 ¥40 起", "link": "https://search.jd.com/Search?keyword=Babycare%E5%B1%B1%E8%8C%B6%E8%BD%BB%E6%9F%94%E7%BA%B1%E5%B8%83NB" },
+    { "name": "碧芭宝贝 大鱼海棠纸尿裤 NB-30 片", "price": "约 ¥35", "link": "https://search.jd.com/Search?keyword=%E7%A2%A7%E8%8A%AD%E5%AE%9D%E8%B4%9D%E5%A4%A7%E9%B1%BC%E6%B5%B7%E7%BA%B2%E7%BA%B8%E5%B8%83NB" },
+    { "name": "全棉时代 婴儿手口湿巾 大包", "price": "约 ¥30", "link": "https://search.jd.com/Search?keyword=%E5%85%A8%E6%A3%89%E6%97%B6%E4%BB%A3%E5%A9%B4%E5%84%BF%E6%89%8B%E5%8F%A3%E6%B9%BF%E5%B7%BE%E5%A4%A7%E5%8C%85" }
   ],
   "policies": [
     "分娩「零自付」：医保政策范围内分娩费用个人无需支付（湖南2026年7月起推行）",
