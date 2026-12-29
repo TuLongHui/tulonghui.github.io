@@ -1,0 +1,200 @@
+{
+ "version": "20261228.1",
+ "scarProducts": {
+  "patches": [
+   {
+    "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/img/scar/scar-tape-hm.jpg",
+    "thumb": "/assets/scar/scar-tape-hm.jpg",
+    "name": "痕美疤痕贴",
+    "brand": "Scarban",
+    "price": "188元~388元",
+    "priceEn": "¥188~388",
+    "tagKey": "scarTagWan",
+    "jdUrl": "https://u.jd.com/mGoi1GD",
+    "desc": "硅酮胶片，权威指南一线去疤材料，可剪裁反复使用",
+    "descEn": "First-line silicone sheet; cut to size and reusable."
+   },
+   {
+    "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/img/scar/scar-tape-cicacare.jpg",
+    "thumb": "/assets/scar/scar-tape-cicacare.jpg",
+    "name": "仙卡硅酮胶片",
+    "brand": "CICA-CARE",
+    "price": "108元~388元",
+    "priceEn": "¥108~388",
+    "jdUrl": "https://u.jd.com/m1o1PYr",
+    "desc": "进口硅酮胶片，适合大面积平坦部位，日夜可贴",
+    "descEn": "Imported silicone sheet for large flat areas, day and night."
+   },
+   {
+    "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/img/scar/scar-tape-mepiform.jpg",
+    "thumb": "/assets/scar/scar-tape-mepiform.jpg",
+    "name": "美皮护疤痕贴",
+    "brand": "Mepiform",
+    "price": "60元~160元",
+    "priceEn": "¥60~160",
+    "jdUrl": "https://u.jd.com/maoaA7k",
+    "desc": "轻薄自粘硅酮贴，柔软透气，关节部位也适用",
+    "descEn": "Thin self-adhesive silicone sheet; soft for joints."
+   }
+  ],
+  "gels": [
+   {
+    "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/img/scar/scar-gel-kelocote.jpg",
+    "thumb": "/assets/scar/scar-gel-kelocote.jpg",
+    "name": "芭克硅酮凝胶",
+    "brand": "KELO-COTE",
+    "price": "108元~688元",
+    "priceShort": "108元~688元",
+    "priceEn": "¥108~688",
+    "priceShortEn": "¥108~688",
+    "jdUrl": "https://u.jd.com/hGVwyqO",
+    "desc": "硅酮凝胶，抑制增生、淡化手术疤，退痂后每日2次薄涂",
+    "descEn": "Silicone gel; softens raised and surgical scars. Apply twice daily after scab shedding."
+   },
+   {
+    "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/img/scar/scar-gel-hm.jpg",
+    "thumb": "/assets/scar/scar-gel-hm.jpg",
+    "name": "痕美疤痕硅凝胶",
+    "brand": "Scarban",
+    "price": "388元~488元",
+    "priceEn": "¥388~488",
+    "tagKey": "scarTagWan",
+    "jdUrl": "https://u.jd.com/maobivo",
+    "desc": "硅酮凝胶，抑制疤痕增生，退痂后坚持使用",
+    "descEn": "Silicone gel; inhibits scar growth. Use consistently."
+   },
+   {
+    "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/img/scar/scar-ointment-hongmeisu-renhe.jpg",
+    "thumb": "/assets/scar/scar-ointment-hongmeisu-renhe.jpg",
+    "name": "红霉素软膏",
+    "brand": "仁和",
+    "price": "5元~15元",
+    "priceEn": "¥5~15",
+    "tagKey": "scarTagWan",
+    "jdUrl": "https://u.jd.com/xGaciOd",
+    "desc": "抗生素软膏，预防创面感染，软化血痂",
+    "descEn": "Antibiotic ointment; prevents wound infection, softens scabs."
+   },
+   {
+    "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/img/scar/scar-gel-yifu.jpg",
+    "thumb": "/assets/scar/scar-gel-yifu.jpg",
+    "name": "人表皮生长因子",
+    "brand": "易孚",
+    "price": "55元~80元",
+    "priceShort": "55元~80元",
+    "priceEn": "¥55~80",
+    "priceShortEn": "¥55~80",
+    "jdUrl": "https://item.jingdonghealth.cn/100010603722.html",
+    "desc": "促进创面愈合与上皮再生，适用于新鲜愈合创面",
+    "descEn": "Promotes wound healing and epithelial regeneration on fresh wounds."
+   },
+   {
+    "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/img/scar/scar-ointment-jixuegan.jpg",
+    "thumb": "/assets/scar/scar-ointment-jixuegan.jpg",
+    "name": "积雪苷霜软膏",
+    "brand": "芙原",
+    "price": "9元~29元",
+    "priceEn": "¥9~29",
+    "jdUrl": "https://u.jd.com/xaa48f2",
+    "desc": "积雪草提取物，促进创伤愈合，改善红斑与早期疤痕",
+    "descEn": "Centella extract; promotes healing and improves early scars."
+   },
+   {
+    "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/img/scar/scar-gel-xilaituo.jpg",
+    "thumb": "/assets/scar/scar-gel-xilaituo.jpg",
+    "name": "喜辽妥乳膏",
+    "brand": "Hirudoid",
+    "price": "60元~90元",
+    "priceEn": "¥60~90",
+    "jdUrl": "https://u.jd.com/xD6je3r",
+    "desc": "肝素类成分，软化陈旧疤痕，消退红肿与硬结",
+    "descEn": "Heparinoid cream; softens old scars, reduces swelling and induration."
+   }
+  ],
+  "tension": [
+   {
+    "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/img/scar/scar-tension-stryker.jpg",
+    "thumb": "/assets/scar/scar-tension-stryker.jpg",
+    "name": "美国Zipline减张器",
+    "brand": "Stryker",
+    "price": "900元~1200元",
+    "priceEn": "¥900~1200",
+    "jdUrl": "https://u.jd.com/mros5kd",
+    "desc": "医用减张器，分散伤口张力，预防疤痕变宽",
+    "descEn": "Reduces wound tension to prevent scar widening."
+   },
+   {
+    "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/img/scar/scar-tension-omnistrip.jpg",
+    "thumb": "/assets/scar/scar-tension-omnistrip.jpg",
+    "name": "德免减张贴",
+    "brand": "Omnistrip",
+    "price": "25元~50元",
+    "priceEn": "¥25~50",
+    "jdUrl": "https://u.jd.com/mGoQqbg",
+    "desc": "医用减张贴，低敏固定，淡化术后疤痕",
+    "descEn": "Hypoallergenic tension-relief strips for surgical scars."
+   }
+  ],
+  "tapes": [
+   {
+    "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/img/scar/scar-tape-winner.jpg",
+    "thumb": "/assets/scar/scar-tape-winner.jpg",
+    "name": "优肌绊低敏胶带",
+    "brand": "稳健医疗",
+    "price": "7元~15元",
+    "priceEn": "¥7~15",
+    "tagKey": "scarTagGroup",
+    "jdUrl": "https://u.jd.com/xD6C3hD",
+    "desc": "低敏胶带，日常减张替代方案，按需剪裁",
+    "descEn": "Hypoallergenic tape; cut-to-size tension relief."
+   }
+  ],
+  "pressure": [
+   {
+    "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/img/scar/scar-pressure.jpg",
+    "thumb": "/assets/scar/scar-pressure.jpg",
+    "name": "疤痕压力衣",
+    "brand": "定制",
+    "price": "数百元~上千元",
+    "priceShort": "数百元~上千元",
+    "priceEn": "Custom pricing",
+    "priceShortEn": "Custom",
+    "jdUrl": "https://u.jd.com/41PKGH6",
+    "jdBtnText": "京东购买",
+    "jdBtnTextEn": "Buy on JD.com",
+    "desc": "定制弹力加压，抑制增生性疤痕，需长期佩戴",
+    "descEn": "Custom pressure garment; long-term wear for hypertrophic scars."
+   },
+   {
+    "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/img/scar/scar-pad-cylinder.jpg",
+    "thumb": "/assets/scar/scar-pad-cylinder.jpg",
+    "name": "圆柱硅酮加压垫",
+    "brand": "通用",
+    "price": "数十元~数百元",
+    "priceShort": "数十元~数百元",
+    "priceEn": "Tens~Hundreds of yuan",
+    "priceShortEn": "Tens~Hundreds",
+    "jdUrl": "https://u.jd.com/4OSeQHk",
+    "jdBtnText": "京东购买",
+    "jdBtnTextEn": "Buy on JD.com",
+    "desc": "圆柱硅酮垫局部加压，适合耳廓、鼻部等小部位，抑制疤痕增生",
+    "descEn": "Cylindrical silicone pad for local pressure on small areas (ear/nose) to inhibit scar growth."
+   },
+   {
+    "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/img/scar/scar-bandage-ueconch.jpg",
+    "thumb": "/assets/scar/scar-bandage-ueconch.jpg",
+    "name": "自粘弹力绷带",
+    "brand": "UECONCH",
+    "price": "5元~10元",
+    "priceShort": "5元~10元",
+    "priceEn": "¥5~10",
+    "priceShortEn": "¥5~10",
+    "jdUrl": "https://u.jd.com/oGIgLnk",
+    "jdBtnText": "京东购买",
+    "jdBtnTextEn": "Buy on JD.com",
+    "desc": "弹性绷带辅助加压包扎，柔软透气、自粘易撕",
+    "descEn": "Elastic bandage for mild compression; soft and breathable."
+   }
+  ]
+ }
+}
