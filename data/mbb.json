@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-29-9",
+  "version": "2026-12-29-10",
   "updatedAt": "2026-12-29",
   "scienceVisible": true,
   "shopping": [
@@ -7,7 +7,7 @@
       "cat": "待产包",
       "name": "十月结晶 待产包 40 件套（京东自营 · 热销第一）",
       "price": "约 ¥206",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s1_daily_bag.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s1_daily_bag.jpg",
       "link": "https://u.jd.com/hroIumF",
       "list": [
         "产褥垫 x6",
@@ -34,7 +34,7 @@
       "cat": "待产包",
       "name": "子初 待产包 20 件套（百元内热销）",
       "price": "约 ¥89",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s8_ziyu.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s8_ziyu.jpg",
       "link": "https://search.jd.com/Search?keyword=%E5%AD%90%E5%88%9D%E5%BE%85%E4%BA%A7%E5%8C%8520%E4%BB%B6%E5%A5%97",
       "list": [
         "产褥垫 x4",
@@ -53,182 +53,182 @@
       "cat": "待产包",
       "name": "Babycare 礼遇待产包 30 件套（99 元热销）",
       "price": "约 ¥99",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s23_babycare_bag.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s23_babycare_bag.jpg",
       "link": "https://u.jd.com/h1e4hKA"
     },
     {
       "cat": "待产包",
       "name": "嫚熙 待产包 31 件套（医护级）",
       "price": "约 ¥165",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s24_moxi_bag.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s24_moxi_bag.jpg",
       "link": "https://search.jd.com/Search?keyword=%E5%AB%9A%E7%86%99%E5%BE%85%E4%BA%A7%E5%8C%8531%E4%BB%B6%E5%A5%97"
     },
     {
       "cat": "待产包",
       "name": "开丽 待产包 8 件套（45 元入门）",
       "price": "约 ¥45",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s23_babycare_bag.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s23_babycare_bag.jpg",
       "link": "https://search.jd.com/Search?keyword=%E5%BC%80%E4%B8%BD%E5%BE%85%E4%BA%A7%E5%8C%858%E4%BB%B6%E5%A5%97"
     },
     {
       "cat": "待产包",
       "name": "全棉时代 待产包 12 件套",
       "price": "约 ¥120",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s24_moxi_bag.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s24_moxi_bag.jpg",
       "link": "https://search.jd.com/Search?keyword=%E5%85%A8%E6%A3%89%E6%97%B6%E4%BB%A3%E5%BE%85%E4%BA%A7%E5%8C%8512%E4%BB%B6%E5%A5%97"
     },
     {
       "cat": "纸尿裤",
       "name": "Babycare 山茶轻柔纸尿裤 NB/S 码",
       "price": "约 ¥40 起",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s2_shanpao.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s2_shanpao.jpg",
       "link": "https://search.jd.com/Search?keyword=Babycare%E5%B1%B1%E8%8C%B6%E8%BD%BB%E6%9F%94%E7%BA%B8%E5%B8%83NB"
     },
     {
       "cat": "纸尿裤",
       "name": "碧芭宝贝 大鱼海棠纸尿裤 NB-30 片",
       "price": "约 ¥35",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s3_dahuyu.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s3_dahuyu.jpg",
       "link": "https://search.jd.com/Search?keyword=%E7%A2%A7%E8%8A%AD%E5%AE%9D%E8%B4%9D%E5%A4%A7%E9%B1%BC%E6%B5%B7%E7%BA%B2%E7%BA%B8%E5%B8%83NB"
     },
     {
       "cat": "纸尿裤",
       "name": "花王 妙而舒纸尿裤 NB/S 码（日系热销）",
       "price": "约 ¥90 起",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s5_kingaway.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s5_kingaway.jpg",
       "link": "https://search.jd.com/Search?keyword=%E8%8A%B1%E7%8E%8B%E5%A6%99%E8%80%85%E7%BA%B8%E5%B8%83NB"
     },
     {
       "cat": "纸尿裤",
       "name": "好奇 铂金装小桃裤纸尿裤 NB",
       "price": "约 ¥60 起",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s6_haogu.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s6_haogu.jpg",
       "link": "https://search.jd.com/Search?keyword=%E5%A5%BD%E5%A5%87%E9%93%81%E9%87%91%E8%A3%85%E7%BA%B8%E5%B8%83NB"
     },
     {
       "cat": "纸尿裤",
       "name": "帮宝适 一级帮纸尿裤 NB",
       "price": "约 ¥70",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s2_shanpao.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s2_shanpao.jpg",
       "link": "https://search.jd.com/Search?keyword=%E5%B8%AE%E5%AE%9D%E9%80%82%E4%B8%80%E7%BA%A7%E5%B8%AE%E7%BA%B8%E5%B8%83NB"
     },
     {
       "cat": "纸尿裤",
       "name": "露安适 安敏微气候夜用 NB60",
       "price": "约 ¥150",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s3_dahuyu.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s3_dahuyu.jpg",
       "link": "https://search.jd.com/Search?keyword=%E9%9C%B2%E5%AE%89%E9%80%82%E5%A5%B6%E5%B8%83NB"
     },
     {
       "cat": "奶瓶",
       "name": "贝亲 自然实感玻璃奶瓶 160ml",
       "price": "约 ¥35",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s9_pingbei.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s9_pingbei.jpg",
       "link": "https://search.jd.com/Search?keyword=%E8%B4%9D%E4%BA%B2%E7%8E%BB%E7%92%83%E5%A5%B6%E7%93%B6160ml"
     },
     {
       "cat": "奶瓶",
       "name": "布朗博士 防胀气奶瓶 150ml",
       "price": "约 ¥60",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s10_baixiao.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s10_baixiao.jpg",
       "link": "https://search.jd.com/Search?keyword=%E5%B8%83%E6%9C%97%E5%8D%9A%E5%A3%AB%E9%98%B2%E8%83%80%E6%B0%94%E5%A5%B6%E7%93%B6"
     },
     {
       "cat": "奶瓶",
       "name": "可么多么 PPSU 奶瓶 150ml",
       "price": "约 ¥55",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s11_pps.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s11_pps.jpg",
       "link": "https://search.jd.com/Search?keyword=%E5%8F%AF%E4%B9%88%E5%A4%9A%E5%B0%91PPSU%E5%A5%B6%E7%93%B6"
     },
     {
       "cat": "奶瓶",
       "name": "NUK 宽口玻璃奶瓶 240ml",
       "price": "约 ¥45",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s12_nuk.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s12_nuk.jpg",
       "link": "https://search.jd.com/Search?keyword=NUK%E5%AE%BD%E5%8F%A3%E5%A5%B6%E7%93%B6240ml"
     },
     {
       "cat": "奶瓶",
       "name": "世喜 断奶奶瓶 160ml",
       "price": "约 ¥40",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s10_baixiao.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s10_baixiao.jpg",
       "link": "https://search.jd.com/Search?keyword=%E4%B8%96%E5%96%9C%E6%96%AD%E5%A5%B6%E7%93%B6"
     },
     {
       "cat": "奶瓶",
       "name": "hegen 液态硅胶奶瓶 150ml",
       "price": "约 ¥80",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s11_pps.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s11_pps.jpg",
       "link": "https://search.jd.com/Search?keyword=hegen%E5%A5%B6%E7%93%B6"
     },
     {
       "cat": "奶粉",
       "name": "爱他美 卓萃幼儿配方奶粉 3 段",
       "price": "约 ¥200",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s13_aitemai.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s13_aitemai.jpg",
       "link": "https://search.jd.com/Search?keyword=%E7%88%B1%E4%BB%96%E7%BE%8E%E5%8D%93%E8%90%833%E6%AE%B5"
     },
     {
       "cat": "奶粉",
       "name": "飞鹤 星飞帆幼儿配方奶粉 3 段",
       "price": "约 ¥180",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s14_feihe.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s14_feihe.jpg",
       "link": "https://search.jd.com/Search?keyword=%E9%A3%9E%E9%B9%A4%E6%98%9F%E9%A3%9E%E5%B8%863%E6%AE%B5"
     },
     {
       "cat": "奶粉",
       "name": "伊利 金领冠珍护幼儿奶粉 3 段",
       "price": "约 ¥190",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s15_jinlingguan.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s15_jinlingguan.jpg",
       "link": "https://search.jd.com/Search?keyword=%E9%87%91%E9%A2%86%E5%86%A0%E7%8F%8D%E6%8A%A43%E6%AE%B5"
     },
     {
       "cat": "奶粉",
       "name": "惠氏 启赋蕴淳幼儿奶粉 3 段",
       "price": "约 ¥220",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s16_qifu.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s16_qifu.jpg",
       "link": "https://search.jd.com/Search?keyword=%E5%90%AF%E8%B5%8B%E8%95%B43%E6%AE%B5"
     },
     {
       "cat": "奶粉",
       "name": "美赞臣 蓝臻幼儿奶粉 3 段",
       "price": "约 ¥210",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s13_aitemai.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s13_aitemai.jpg",
       "link": "https://search.jd.com/Search?keyword=%E7%BE%8E%E8%B5%9E%E8%87%A3%E8%93%9D%E8%87%A33%E6%AE%B5"
     },
     {
       "cat": "奶粉",
       "name": "君乐宝 乐铂幼儿奶粉 3 段",
       "price": "约 ¥160",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s14_feihe.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s14_feihe.jpg",
       "link": "https://search.jd.com/Search?keyword=%E5%90%9B%E4%B9%90%E5%AE%9D%E4%B9%90%E9%93%9B3%E6%AE%B5"
     },
     {
       "cat": "棉柔巾·湿巾",
       "name": "Babycare 婴儿棉柔巾 大包（干湿两用）",
       "price": "约 ¥25",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s4_mianrou.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s4_mianrou.jpg",
       "link": "https://search.jd.com/Search?keyword=Babycare%E5%A9%B4%E5%84%BF%E6%A3%89%E6%9F%94%E5%B7%BE"
     },
     {
       "cat": "棉柔巾·湿巾",
       "name": "全棉时代 婴儿手口湿巾 大包",
       "price": "约 ¥30",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s7_shoushi.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s7_shoushi.jpg",
       "link": "https://search.jd.com/Search?keyword=%E5%85%A8%E6%A3%89%E6%97%B6%E4%BB%A3%E5%A9%B4%E5%84%BF%E6%89%8B%E5%8F%A3%E6%B9%BF%E5%B7%BE%E5%A4%A7%E5%8C%85"
     },
     {
       "cat": "棉柔巾·湿巾",
       "name": "子初 婴儿棉柔巾 大包（加厚款）",
       "price": "约 ¥20",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s21_mianrou2.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s21_mianrou2.jpg",
       "link": "https://search.jd.com/Search?keyword=%E5%AD%90%E5%88%9D%E5%A9%B4%E5%84%BF%E6%A3%89%E6%9F%94%E5%B7%BE"
     },
     {
       "cat": "棉柔巾·湿巾",
       "name": " babycare 婴儿手口湿巾 大包",
       "price": "约 ¥28",
-      "img": "https://cdn.jsdelivr.net/gh/TuLongHui/tulonghui.github.io@main/images/shopping/s22_shoukou2.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s22_shoukou2.jpg",
       "link": "https://search.jd.com/Search?keyword=babycare%E5%A9%B4%E5%84%BF%E6%89%8B%E5%8F%A3%E6%B9%BF%E5%B7%BE"
     }
   ],
