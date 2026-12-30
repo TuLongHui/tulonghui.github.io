@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30-8",
+  "version": "2026-12-30-9",
   "updatedAt": "2026-12-29",
   "scienceVisible": true,
   "shopping": [
@@ -253,6 +253,27 @@
       "price": "约 ¥260",
       "img": "https://tulonghui.github.io/images/shopping/s9_pingbei.jpg",
       "link": "https://u.jd.com/tvdIk93"
+    },
+    {
+      "cat": "奶瓶",
+      "name": "布朗博士 婴儿防胀气 PPSU 奶瓶 270ml（144.4 元）",
+      "price": "约 ¥144.4",
+      "img": "https://tulonghui.github.io/images/shopping/s10_baixiao.jpg",
+      "link": "https://u.jd.com/t3dQEFI"
+    },
+    {
+      "cat": "奶瓶",
+      "name": "可么多么 断奶奶瓶仿母乳硅胶 250ml（165 元）",
+      "price": "约 ¥165",
+      "img": "https://tulonghui.github.io/images/shopping/s11_pps.jpg",
+      "link": "https://u.jd.com/tSduRTy"
+    },
+    {
+      "cat": "奶瓶",
+      "name": "HEGEN 新生儿防呛 PPSU 奶瓶 60ml（88 元）",
+      "price": "约 ¥88",
+      "img": "https://tulonghui.github.io/images/shopping/s11_pps.jpg",
+      "link": "https://u.jd.com/tYdKfDx"
     }
   ],
   "policies": [
