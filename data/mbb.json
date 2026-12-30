@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30-7",
+  "version": "2026-12-30-8",
   "updatedAt": "2026-12-29",
   "scienceVisible": true,
   "shopping": [
@@ -246,6 +246,13 @@
       "price": "约 ¥39.95",
       "img": "https://tulonghui.github.io/images/shopping/s21_mianrou2.jpg",
       "link": "https://u.jd.com/tvdIgCb"
+    },
+    {
+      "cat": "奶瓶",
+      "name": "贝亲 防胀气玻璃奶瓶套装 160ml+240ml（260 元）",
+      "price": "约 ¥260",
+      "img": "https://tulonghui.github.io/images/shopping/s9_pingbei.jpg",
+      "link": "https://u.jd.com/tvdIk93"
     }
   ],
   "policies": [
