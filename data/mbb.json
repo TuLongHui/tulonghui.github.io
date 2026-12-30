@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30-4",
+  "version": "2026-12-30-5",
   "updatedAt": "2026-12-29",
   "scienceVisible": true,
   "shopping": [
@@ -218,6 +218,13 @@
       "price": "约 ¥5.9",
       "img": "https://tulonghui.github.io/images/shopping/s21_mianrou2.jpg",
       "link": "https://u.jd.com/tPdMzOZ"
+    },
+    {
+      "cat": "棉柔巾·湿巾",
+      "name": "全棉时代 婴儿纯棉柔巾 80 抽（8.9 元）",
+      "price": "约 ¥8.9",
+      "img": "https://tulonghui.github.io/images/shopping/s21_mianrou2.jpg",
+      "link": "https://u.jd.com/tntXsv8"
     }
   ],
   "policies": [
