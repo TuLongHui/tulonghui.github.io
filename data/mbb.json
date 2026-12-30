@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30-10",
+  "version": "2026-12-30-11",
   "updatedAt": "2026-12-29",
   "scienceVisible": true,
   "shopping": [
@@ -288,6 +288,27 @@
       "price": "约 ¥301",
       "img": "https://tulonghui.github.io/images/shopping/s16_qifu.jpg",
       "link": "https://u.jd.com/t2diaxi"
+    },
+    {
+      "cat": "奶粉",
+      "name": "美素佳儿 婴儿配方奶粉 1 段 400g（184.99 元）",
+      "price": "约 ¥184.99",
+      "img": "https://tulonghui.github.io/images/shopping/s13_aitemai.jpg",
+      "link": "https://u.jd.com/tPdGGQ0"
+    },
+    {
+      "cat": "奶粉",
+      "name": "爱他美 婴儿配方奶粉 800g（309 元）",
+      "price": "约 ¥309",
+      "img": "https://tulonghui.github.io/images/shopping/s13_aitemai.jpg",
+      "link": "https://u.jd.com/tPdMYai"
+    },
+    {
+      "cat": "奶粉",
+      "name": "飞鹤 婴儿配方奶粉 900g（158 元）",
+      "price": "约 ¥158",
+      "img": "https://tulonghui.github.io/images/shopping/s14_feihe.jpg",
+      "link": "https://u.jd.com/t3ddMpT"
     }
   ],
   "policies": [
