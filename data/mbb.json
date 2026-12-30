@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30-12",
+  "version": "2026-12-30-13",
   "updatedAt": "2026-12-29",
   "scienceVisible": true,
   "shopping": [
@@ -48,14 +48,14 @@
       "cat": "待产包",
       "name": "开丽 待产包 8 件套（45 元入门）",
       "price": "约 ¥45",
-      "img": "https://tulonghui.github.io/images/shopping/s23_babycare_bag.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s30_kaili_bag.jpg",
       "link": "https://u.jd.com/t3txRL6"
     },
     {
       "cat": "待产包",
       "name": "全棉时代 待产包 12 件套",
       "price": "约 ¥120",
-      "img": "https://tulonghui.github.io/images/shopping/s24_moxi_bag.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s29_qm_bag.jpg",
       "link": "https://u.jd.com/tStAWFF"
     },
     {
@@ -76,7 +76,7 @@
       "cat": "纸尿裤",
       "name": "帮宝适 一级帮纸尿裤 NB",
       "price": "约 ¥70",
-      "img": "https://tulonghui.github.io/images/shopping/s2_shanpao.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s25_baobaoshhi.jpg",
       "link": "https://u.jd.com/t3tmX3X"
     },
     {
@@ -90,7 +90,7 @@
       "cat": "棉柔巾·湿巾",
       "name": "全棉时代 婴儿纯棉柔巾 80 抽（8.9 元）",
       "price": "约 ¥8.9",
-      "img": "https://tulonghui.github.io/images/shopping/s21_mianrou2.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s31_qm80.jpg",
       "link": "https://u.jd.com/tntXsv8"
     },
     {
@@ -104,14 +104,14 @@
       "cat": "棉柔巾·湿巾",
       "name": "澳贝 婴幼儿纯棉洗脸巾 80 抽 x6 包（41.9 元）",
       "price": "约 ¥41.9",
-      "img": "https://tulonghui.github.io/images/shopping/s21_mianrou2.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s32_auby.jpg",
       "link": "https://u.jd.com/t2t55jH"
     },
     {
       "cat": "棉柔巾·湿巾",
       "name": "德佑 婴儿超柔干湿两用棉柔巾 80 抽 x6 包（39.95 元）",
       "price": "约 ¥39.95",
-      "img": "https://tulonghui.github.io/images/shopping/s21_mianrou2.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s33_deyou.jpg",
       "link": "https://u.jd.com/tvdIgCb"
     },
     {
@@ -139,7 +139,7 @@
       "cat": "奶瓶",
       "name": "HEGEN 新生儿防呛 PPSU 奶瓶 60ml（88 元）",
       "price": "约 ¥88",
-      "img": "https://tulonghui.github.io/images/shopping/s11_pps.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s26_hegen.jpg",
       "link": "https://u.jd.com/tYdKfDx"
     },
     {
@@ -160,21 +160,21 @@
       "cat": "奶粉",
       "name": "美素佳儿 婴儿配方奶粉 1 段 400g（184.99 元）",
       "price": "约 ¥184.99",
-      "img": "https://tulonghui.github.io/images/shopping/s13_aitemai.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s27_friso.jpg",
       "link": "https://u.jd.com/tPdGGQ0"
     },
     {
       "cat": "奶粉",
       "name": "爱他美 婴儿配方奶粉 800g（309 元）",
       "price": "约 ¥309",
-      "img": "https://tulonghui.github.io/images/shopping/s13_aitemai.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s34_aptamil800.jpg",
       "link": "https://u.jd.com/tPdMYai"
     },
     {
       "cat": "奶粉",
       "name": "飞鹤 婴儿配方奶粉 900g（158 元）",
       "price": "约 ¥158",
-      "img": "https://tulonghui.github.io/images/shopping/s14_feihe.jpg",
+      "img": "https://tulonghui.github.io/images/shopping/s28_feihe900.jpg",
       "link": "https://u.jd.com/t3ddMpT"
     }
   ],
