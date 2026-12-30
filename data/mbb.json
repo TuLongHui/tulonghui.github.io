@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30-3",
+  "version": "2026-12-30-4",
   "updatedAt": "2026-12-29",
   "scienceVisible": true,
   "shopping": [
@@ -211,6 +211,13 @@
       "price": "约 ¥28",
       "img": "https://tulonghui.github.io/images/shopping/s22_shoukou2.jpg",
       "link": "https://search.jd.com/Search?keyword=babycare%E5%A9%B4%E5%84%BF%E6%89%8B%E5%8F%A3%E6%B9%BF%E5%B7%BE"
+    },
+    {
+      "cat": "棉柔巾·湿巾",
+      "name": "全棉时代 纯棉超柔婴儿棉柔巾 25 抽（5.9 元）",
+      "price": "约 ¥5.9",
+      "img": "https://tulonghui.github.io/images/shopping/s21_mianrou2.jpg",
+      "link": "https://u.jd.com/tPdMzOZ"
     }
   ],
   "policies": [
