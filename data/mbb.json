@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30-5",
+  "version": "2026-12-30-7",
   "updatedAt": "2026-12-29",
   "scienceVisible": true,
   "shopping": [
@@ -225,6 +225,20 @@
       "price": "约 ¥8.9",
       "img": "https://tulonghui.github.io/images/shopping/s21_mianrou2.jpg",
       "link": "https://u.jd.com/tntXsv8"
+    },
+    {
+      "cat": "棉柔巾·湿巾",
+      "name": "Babycare 婴儿纯棉干湿两用巾 100 抽 x6 包（65.55 元）",
+      "price": "约 ¥65.55",
+      "img": "https://tulonghui.github.io/images/shopping/s4_mianrou.jpg",
+      "link": "https://u.jd.com/tSt4DdU"
+    },
+    {
+      "cat": "棉柔巾·湿巾",
+      "name": "澳贝 婴幼儿纯棉洗脸巾 80 抽 x6 包（41.9 元）",
+      "price": "约 ¥41.9",
+      "img": "https://tulonghui.github.io/images/shopping/s21_mianrou2.jpg",
+      "link": "https://u.jd.com/t2t55jH"
     }
   ],
   "policies": [
