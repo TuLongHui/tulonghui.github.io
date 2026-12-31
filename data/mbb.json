@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30-13",
+  "version": "2026-12-31-2",
   "updatedAt": "2026-12-29",
   "scienceVisible": true,
   "shopping": [
@@ -176,6 +176,13 @@
       "price": "约 ¥158",
       "img": "https://tulonghui.github.io/images/shopping/s28_feihe900.jpg",
       "link": "https://u.jd.com/t3ddMpT"
+    },
+    {
+      "cat": "待产包",
+      "name": "开丽 待产包母子全套 31 件套（198 元）",
+      "price": "约 ¥198",
+      "img": "https://tulonghui.github.io/images/shopping/s35_kaili31.jpg",
+      "link": "https://u.jd.com/t3CS3vO"
     }
   ],
   "policies": [
